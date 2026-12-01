@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "provider": {
+    "name": "Vladimir Ivanin",
+    "repository": "https://github.com/insales/insales-coder",
+    "branch": "main",
+    "homepage": "https://github.com/insales/insales-coder"
+  },
+  "skills": [
+    {
+      "name": "insales-coder",
+      "description": "Разработка виджетов InSales 4-го поколения — архитектура (info.json, settings_form, snippet.liquid/scss/js, EventBus, иконки), common.js (Cart, Products, EventBus, ajax-товары, формы), Liquid InSales (переменные, фильтры, {% cache %}, {% prefetch %}), ключи кеша, оптимизация collection.menu_image, миграция Splide→TvistV1. Применяй при создании или доработке виджетов, liquid-сниппетов, snippet.js, рефакторинге кеша, замене Splide на Tvist.",
+      "location": "https://github.com/insales/insales-coder/tree/main/skills/insales-coder"
+    }
+  ]
+}
